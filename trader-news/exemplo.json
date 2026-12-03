@@ -1,0 +1,15 @@
+{
+  "watch_terms": ["dividendos", "resultado", "CVM", "juros"],
+  "items": [
+    {
+      "headline": "Companhia ABCD divulga resultado trimestral",
+      "source": "Exemplo",
+      "published_at": "2026-11-20T10:00:00-03:00"
+    },
+    {
+      "headline": "Banco Central comenta perspectiva de juros",
+      "source": "Exemplo",
+      "published_at": "2026-11-19T15:00:00-03:00"
+    }
+  ]
+}

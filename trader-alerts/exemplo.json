@@ -1,0 +1,10 @@
+{
+  "quotes": {
+    "ABCD3": 24.75,
+    "WDOZ26": 5123.5
+  },
+  "alerts": [
+    {"symbol": "ABCD3", "condition": "above", "target_price": 24.5},
+    {"symbol": "WDOZ26", "condition": "below", "target_price": 5100}
+  ]
+}

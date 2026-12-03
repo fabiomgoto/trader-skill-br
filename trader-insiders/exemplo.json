@@ -1,0 +1,24 @@
+{
+  "transactions": [
+    {
+      "symbol": "ABCD3",
+      "person": "Exemplo de administrador",
+      "role": "Diretor",
+      "date": "2026-11-12",
+      "side": "compra",
+      "quantity": 1000,
+      "unit_price_brl": 24.1,
+      "source": "https://www.gov.br/cvm/"
+    },
+    {
+      "symbol": "ABCD3",
+      "person": "Exemplo de administrador",
+      "role": "Diretor",
+      "date": "2026-11-15",
+      "side": "venda",
+      "quantity": 200,
+      "unit_price_brl": 24.8,
+      "source": "https://www.gov.br/cvm/"
+    }
+  ]
+}

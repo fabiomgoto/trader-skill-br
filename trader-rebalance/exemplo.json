@@ -1,0 +1,7 @@
+{
+  "holdings": [
+    {"symbol": "ACAO3", "current_value_brl": 12000, "target_percent": 40},
+    {"symbol": "FIIX11", "current_value_brl": 9000, "target_percent": 35},
+    {"symbol": "TESOURO", "current_value_brl": 9000, "target_percent": 25}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "symbol": "ABCD3",
+  "revenue_brl": 1200000000,
+  "net_income_brl": 150000000,
+  "equity_brl": 900000000,
+  "total_assets_brl": 1800000000,
+  "current_assets_brl": 700000000,
+  "current_liabilities_brl": 500000000,
+  "gross_debt_brl": 350000000,
+  "cash_brl": 100000000,
+  "share_price_brl": 24.5,
+  "shares_outstanding": 100000000,
+  "earnings_per_share_brl": 1.5,
+  "book_value_per_share_brl": 9
+}

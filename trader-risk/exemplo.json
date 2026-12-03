@@ -1,0 +1,8 @@
+{
+  "equity_brl": 50000,
+  "risk_percent": 0.5,
+  "entry_price": 128.5,
+  "stop_price": 126.0,
+  "point_value_brl_per_unit": 1,
+  "quantity_step": 1
+}

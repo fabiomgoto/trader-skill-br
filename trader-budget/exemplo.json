@@ -1,0 +1,8 @@
+{
+  "monthly_net_income_brl": 8000,
+  "fixed_expenses_brl": 3200,
+  "variable_expenses_brl": 1800,
+  "investment_percent": 50,
+  "emergency_fund_target_months": 6,
+  "emergency_fund_current_brl": 12000
+}

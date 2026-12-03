@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "max_pe": 18,
+    "max_pb": 3,
+    "min_roe_percent": 10,
+    "max_net_debt_to_ebitda": 2.5
+  },
+  "assets": [
+    {"symbol": "ABCD3", "pe": 12, "pb": 1.8, "roe_percent": 14, "net_debt_to_ebitda": 1.2},
+    {"symbol": "EFGH4", "pe": 22, "pb": 2.1, "roe_percent": 16, "net_debt_to_ebitda": 0.8},
+    {"symbol": "IJKL3", "pe": 9, "pb": 1.1, "roe_percent": 8, "net_debt_to_ebitda": 0.4}
+  ]
+}

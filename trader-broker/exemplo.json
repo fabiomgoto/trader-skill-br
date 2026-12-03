@@ -1,0 +1,17 @@
+{
+  "orders_per_month": 20,
+  "brokers": [
+    {
+      "name": "Corretora A (exemplo)",
+      "brokerage_fee_per_order_brl": 0,
+      "monthly_platform_fee_brl": 0,
+      "other_monthly_fee_brl": 5
+    },
+    {
+      "name": "Corretora B (exemplo)",
+      "brokerage_fee_per_order_brl": 2.5,
+      "monthly_platform_fee_brl": 0,
+      "other_monthly_fee_brl": 0
+    }
+  ]
+}
